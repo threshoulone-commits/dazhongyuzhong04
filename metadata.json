@@ -1,0 +1,5 @@
+{
+  "name": "Orbital Tide Visualizer",
+  "description": "A 3D interactive demonstration of tidal forces between the Earth and Moon using React Three Fiber and custom WebGL shaders.",
+  "requestFramePermissions": []
+}
